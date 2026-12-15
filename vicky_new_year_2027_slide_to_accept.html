@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030303">
+<title>VICKY GOPHANE | New Year 2027</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #030303;
+  --gold: #c9ad75;
+  --gold-light: #ead9b5;
+  --red: #861923;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 40%, #17130e 0%, #080808 42%, #000 85%);
+  color: var(--gold-light);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  opacity: .09;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 65px 20px 35px;
+  position: relative;
+}
+
+.top-label {
+  font-size: 9px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: .85;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(45px, 8vw, 82px);
+  line-height: .95;
+  text-align: center;
+  color: var(--gold-light);
+}
+
+.year {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(75px, 12vw, 120px);
+  font-weight: 300;
+  letter-spacing: 12px;
+  text-align: center;
+  color: transparent;
+  background: linear-gradient(110deg, #8d7040, #f1dfb5, #aa8952);
+  background-clip: text;
+  -webkit-background-clip: text;
+  margin-top: 5px;
+}
+
+.subtitle {
+  margin-top: 18px;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #a69a83;
+  text-align: center;
+}
+
+.rule {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 38px auto 55px;
+}
+
+
+/* IPHONE-INSPIRED MESSAGE ACCEPTANCE */
+.message-stage {
+  width: min(390px, 90vw);
+  margin: 0 auto;
+}
+.incoming-card {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 22px 26px;
+  min-height: 270px;
+  text-align: center;
+  border: 1px solid rgba(201,173,117,.55);
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(35,31,25,.96), rgba(7,7,7,.98) 70%);
+  box-shadow: 0 24px 70px rgba(0,0,0,.72), inset 0 0 35px rgba(201,173,117,.045);
+  backdrop-filter: blur(18px);
+}
+.incoming-card::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(201,173,117,.16);
+  border-radius: 21px;
+  pointer-events: none;
+}
+.call-status {
+  position: relative;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a99a7d;
+  margin-bottom: 25px;
+}
+.caller-name {
+  position: relative;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(35px, 8vw, 47px);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--gold-light);
+}
+.caller-subtitle {
+  position: relative;
+  margin-top: 11px;
+  color: #b9a982;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+.incoming-message {
+  position: relative;
+  margin-top: 16px;
+  color: #e4d5b5;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  animation: messagePulse 2.2s ease-in-out infinite;
+}
+@keyframes messagePulse {
+  0%, 100% { opacity: .72; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}
+.accept-track {
+  position: relative;
+  height: 58px;
+  margin: 28px auto 0;
+  max-width: 310px;
+  border-radius: 40px;
+  border: 1px solid rgba(201,173,117,.48);
+  background: rgba(255,255,255,.075);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,.35);
+  touch-action: pan-y;
+  user-select: none;
+}
+.accept-label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #c9b98f;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+.accept-handle {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #17120b;
+  font-size: 21px;
+  font-weight: 500;
+  background: linear-gradient(145deg, #f0dfb8, #b89558);
+  box-shadow: 0 3px 15px rgba(0,0,0,.45);
+  cursor: grab;
+  z-index: 2;
+  transition: left .18s ease, transform .18s ease;
+}
+.accept-handle:active { cursor: grabbing; transform: scale(.96); }
+.accept-track.accepted .accept-handle {
+  left: calc(100% - 51px);
+  cursor: default;
+}
+.accept-track.accepted .accept-label { opacity: 0; }
+.slide-note {
+  position: relative;
+  margin-top: 12px;
+  color: #85785f;
+  font-size: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.hint {
+  margin-top: 25px;
+  color: #8d8069;
+  font-size: 8px;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+}
+@media (max-width: 480px) {
+  .incoming-card { min-height: 260px; padding: 30px 16px 23px; }
+  .accept-track { max-width: 285px; }
+}
+
+/* PERSONAL LETTER */
+
+.full-letter {
+  display: none;
+  width: min(560px, 90vw);
+  margin: 55px auto 0;
+  padding: 42px 35px;
+  background: linear-gradient(145deg, #171512, #080808 60%, #100c09);
+  color: #d9bd83;
+  text-align: center;
+  border: 1px solid #a58a55;
+  box-shadow:
+    inset 0 0 0 5px rgba(201,173,117,.035),
+    0 20px 65px rgba(0,0,0,.7);
+}
+
+.full-letter.visible {
+  display: block;
+  animation: reveal 1.2s ease both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.eyebrow {
+  font-size: 8px;
+  letter-spacing: 4px;
+  color: #947447;
+  margin-bottom: 24px;
+}
+
+.full-letter h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 39px;
+  margin-bottom: 22px;
+  color: #d9bd83;
+}
+
+.full-letter p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  line-height: 1.65;
+  margin: 0 auto 16px;
+  max-width: 440px;
+  color: #c9ad75;
+}
+
+.signature {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  margin-top: 28px;
+  line-height: 1.4;
+  color: #a52a32;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 65px;
+  text-align: center;
+}
+
+.footer-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  letter-spacing: 4px;
+  color: var(--gold);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+  margin-top: 25px;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c9ad75;
+  text-decoration: none;
+  font-size: 8px;
+  letter-spacing: 2px;
+  transition: color .3s ease, transform .3s ease;
+}
+
+.socials a svg {
+  width: 22px;
+  height: 22px;
+  transition: transform .3s ease;
+}
+
+.socials a:hover {
+  color: #f1dfb5;
+  transform: translateY(-2px);
+}
+
+.socials a:hover svg {
+  transform: scale(1.1);
+}
+
+.footer-note {
+  margin-top: 25px;
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: #625b4f;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .page {
+    padding: 48px 17px 30px;
+  }
+
+  .top-label {
+    letter-spacing: 3px;
+    font-size: 8px;
+  }
+
+  .envelope-stage {
+    height: 245px;
+  }
+
+  .envelope {
+    height: 195px;
+  }
+
+  .envelope-flap {
+    height: 110px;
+  }
+
+  .seal {
+    top: 90px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .letter {
+    height: 180px;
+  }
+
+  .envelope.open .letter {
+    transform: translateY(-150px);
+  }
+
+  .full-letter {
+    padding: 34px 22px;
+  }
+
+  .full-letter h2 {
+    font-size: 34px;
+  }
+
+  .full-letter p {
+    font-size: 18px;
+  }
+
+  .socials {
+    gap: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+  <div class="top-label">
+    A PERSONAL NOTE FROM VICKY GOPHANE
+  </div>
+
+  <h1>
+    Advance Happy<br>
+    New Year
+  </h1>
+
+  <div class="year">2027</div>
+
+  <div class="subtitle">
+    A New Chapter · A Beautiful Beginning
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- INCOMING MESSAGE FROM VICKY -->
+  <div class="message-stage">
+    <div class="incoming-card" id="incomingCard">
+      <div class="call-status">A little surprise for you</div>
+      <div class="caller-name">Vicky Gophane</div>
+      <div class="caller-subtitle">NEW YEAR 2027</div>
+      <div class="incoming-message">Open message from Vicky</div>
+      <div class="accept-track" id="acceptTrack" aria-label="Slide to accept and open the message">
+        <div class="accept-label">slide to accept</div>
+        <div class="accept-handle" id="acceptHandle" role="slider" tabindex="0"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+             aria-label="Slide right to open Vicky's message">›</div>
+      </div>
+      <div class="slide-note">A message is waiting for you</div>
+    </div>
+  </div>
+
+  <div class="hint" id="hint">
+    Slide to open your personal message · 2027
+  </div>
+
+  <!-- FULL PERSONAL LETTER -->
+
+  <section class="full-letter" id="fullLetter">
+
+    <div class="eyebrow">
+      A NOTE FROM THE HEART · 2027
+    </div>
+
+    <h2>Dear Friend,</h2>
+
+    <p>
+      As we welcome another beautiful year, I just want to thank you
+      for being a part of my 2026. Every conversation, every smile,
+      and every little memory has made the year more special.
+    </p>
+
+    <p>
+      I hope 2027 brings you endless happiness, genuine laughter,
+      beautiful opportunities, and the courage to achieve everything
+      your heart dreams of.
+    </p>
+
+    <p>
+      May this new chapter be filled with peace, success, love,
+      and moments that make life truly unforgettable.
+    </p>
+
+    <p>
+      Thank you for being you. Here's to more memories, more smiles,
+      and another wonderful year ahead.
+    </p>
+
+    <div class="signature">
+      With love,<br>
+      VICKY GOPHANE ♡
+    </div>
+
+  </section>
+
+  <!-- SOCIAL LINKS -->
+
+  <footer class="footer">
+
+    <div class="footer-name">
+      VICKY GOPHANE
+    </div>
+
+    <div class="socials">
+
+      <a href="https://www.instagram.com/vicky.gophane/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Connect on Instagram">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.8" r="1"
+                  fill="currentColor" stroke="none"/>
+        </svg>
+
+        <span>INSTAGRAM</span>
+      </a>
+
+      <a href="https://wa.me/919637306424"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Connect on WhatsApp">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5"
+             stroke-linecap="round" stroke-linejoin="round">
+
+          <path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/>
+
+          <path d="M9 8.5c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.2 1.6 2.1 2.1.3.2.5.2.7 0l.7-.8c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.4-.5.4-1.1.5-1.7.3-1-.3-2.2-.9-3.3-1.9-1.2-1.1-2-2.4-2.3-3.4-.3-1 .1-1.9.4-2.5Z"
+                fill="currentColor" stroke="none"/>
+        </svg>
+
+        <span>WHATSAPP</span>
+      </a>
+
+    </div>
+
+    <div class="footer-note">
+      MADE WITH CARE · NEW YEAR 2027
+    </div>
+
+  </footer>
+
+</main>
+
+<script>
+const acceptTrack = document.getElementById('acceptTrack');
+const acceptHandle = document.getElementById('acceptHandle');
+const fullLetter = document.getElementById('fullLetter');
+const hint = document.getElementById('hint');
+
+let dragging = false;
+let accepted = false;
+let startX = 0;
+let startLeft = 5;
+
+function maxTravel() {
+  return acceptTrack.clientWidth - acceptHandle.offsetWidth - 10;
+}
+
+function setHandle(clientX) {
+  const rect = acceptTrack.getBoundingClientRect();
+  const travel = maxTravel();
+  const next = Math.max(5, Math.min(travel + 5, startLeft + clientX - startX));
+  acceptHandle.style.left = next + 'px';
+  const progress = Math.round(((next - 5) / travel) * 100);
+  acceptHandle.setAttribute('aria-valuenow', String(progress));
+
+  if (progress >= 92) {
+    openMessage();
+  }
+}
+
+function beginSlide(event) {
+  if (accepted) return;
+  dragging = true;
+  startX = event.clientX;
+  startLeft = parseFloat(getComputedStyle(acceptHandle).left) || 5;
+  acceptHandle.setPointerCapture?.(event.pointerId);
+  event.preventDefault();
+}
+
+function moveSlide(event) {
+  if (!dragging || accepted) return;
+  setHandle(event.clientX);
+}
+
+function endSlide() {
+  if (!dragging || accepted) return;
+  dragging = false;
+  acceptHandle.style.left = '5px';
+  acceptHandle.setAttribute('aria-valuenow', '0');
+}
+
+function openMessage() {
+  if (accepted) return;
+  accepted = true;
+  dragging = false;
+  acceptTrack.classList.add('accepted');
+  acceptHandle.setAttribute('aria-valuenow', '100');
+  acceptHandle.setAttribute('aria-label', 'Message accepted');
+  hint.textContent = 'A message, especially for you';
+
+  setTimeout(() => {
+    fullLetter.classList.add('visible');
+    fullLetter.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, 650);
+}
+
+acceptHandle.addEventListener('pointerdown', beginSlide);
+acceptHandle.addEventListener('pointermove', moveSlide);
+acceptHandle.addEventListener('pointerup', endSlide);
+acceptHandle.addEventListener('pointercancel', endSlide);
+
+acceptHandle.addEventListener('keydown', (event) => {
+  if (accepted) return;
+  if (event.key === 'ArrowRight' || event.key === 'End' || event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    openMessage();
+  }
+});
+</script>
+
+</body>
+</html>
