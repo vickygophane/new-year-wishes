@@ -1,308 +1,795 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#050008">
 <title>VICKY GOPHANE | New Year 2027</title>
-<meta name="claude:search" content="A dark purple and black New Year 2027 greeting card. It has a live countdown to midnight on New Year, a slide-to-open personal letter with floating balloons and falling flowers, and a suggestion box that sends a note by WhatsApp. Also known as a digital greeting card or invitation.">
-<meta property="og:title" content="A Personal New Year 2027 Note from VICKY GOPHANE">
-<meta property="og:description" content="Slide to open your personal New Year 2027 message.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="A magical personal New Year 2027 experience from Vicky Gophane.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700;italic&family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--pb:#b84dff;--pm:#8a2be2;--mut:#9b93a3;--bd:rgba(157,78,221,.45);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{min-height:100vh;background:#000;color:#fff;font-family:'Montserrat',sans-serif;overflow-x:hidden;display:flex;flex-direction:column;justify-content:center}
-#cv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
-.glow{position:fixed;top:42%;left:50%;transform:translate(-50%,-50%);width:340px;height:340px;background:radial-gradient(circle,rgba(138,43,226,.16),transparent 70%);pointer-events:none}
-.page{position:relative;z-index:5;width:100%;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 18px}
-.rv{opacity:0;transform:translateY(18px);animation:fadeUp .95s cubic-bezier(.16,1,.3,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}
-@keyframes fadeUp{to{opacity:1;transform:none}}
-.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 24px;width:170px}
-.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--pm))}
-.orn i:last-child{background:linear-gradient(90deg,var(--pm),transparent)}
-.orn b{width:6px;height:6px;background:var(--pb);transform:rotate(45deg);box-shadow:0 0 12px var(--pb)}
-.cd{text-align:center;margin:0 auto 28px}
-.cd-t{font-size:9px;letter-spacing:4px;color:var(--pb);text-transform:uppercase;margin-bottom:14px}
-.cd-row{display:flex;gap:10px;justify-content:center}
-.cd-box{width:66px;padding:12px 0 9px;border-radius:16px;border:1px solid var(--bd);background:#0b0412;box-shadow:0 0 24px rgba(138,43,226,.15)}
-.cd-n{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:26px;line-height:1}
-.cd-l{margin-top:7px;font-size:7.5px;letter-spacing:2.5px;color:var(--mut);text-transform:uppercase}
-.cd-done{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--pb);text-shadow:0 0 18px rgba(184,77,255,.5)}
-.stage{width:min(400px,92vw);margin:0 auto;perspective:1000px}
-.card{position:relative;overflow:hidden;padding:38px 24px 30px;text-align:center;border-radius:32px;background:linear-gradient(160deg,#0b0412,#030105 65%,#000);border:1px solid var(--bd);box-shadow:0 28px 80px rgba(0,0,0,.95),0 0 42px rgba(138,43,226,.15),inset 0 1px 1px rgba(184,77,255,.18);transition:transform .2s ease-out}
-.card::before{content:"";position:absolute;inset:9px;border:1px solid rgba(157,78,221,.18);border-radius:24px;pointer-events:none}
-.ring{position:relative;width:66px;height:66px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#1d0733,#040008);border:1px solid var(--pm);box-shadow:0 0 24px rgba(138,43,226,.35)}
-.ring::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(184,77,255,.35);animation:pulse 2.5s cubic-bezier(.24,0,.38,1) infinite}
-@keyframes pulse{0%{transform:scale(.95);opacity:.85}100%{transform:scale(1.3);opacity:0}}
-.mono{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:20px;letter-spacing:1.5px}
-.name{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(23px,6.2vw,29px);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;line-height:1.15}
-.sub{margin-top:10px;color:#d6cde0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20.5px}
-.track{position:relative;height:60px;margin:28px auto 0;max-width:315px;border-radius:50px;border:1px solid var(--bd);background:#040108;box-shadow:inset 0 3px 14px rgba(0,0,0,.95);touch-action:pan-y;user-select:none;overflow:hidden}
-.fill{position:absolute;top:0;left:0;bottom:0;width:56px;background:linear-gradient(90deg,rgba(67,16,117,.4),rgba(184,77,255,.45));border-radius:50px;pointer-events:none}
-.lbl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-left:34px;font-size:9.5px;font-weight:500;letter-spacing:3px;text-transform:uppercase;pointer-events:none;background:linear-gradient(90deg,#635373,#fff 50%,#635373);background-size:200% auto;color:transparent;background-clip:text;-webkit-background-clip:text;animation:shim 2.6s linear infinite}
-@keyframes shim{0%{background-position:200% center}100%{background-position:-200% center}}
-.handle{position:absolute;top:5px;left:5px;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#c266ff,#6b14b8);box-shadow:0 4px 16px rgba(0,0,0,.85),0 0 20px rgba(184,77,255,.55);cursor:grab;z-index:3}
-.handle svg{width:20px;height:20px;stroke:#fff;stroke-width:2.3}
-.track.done .handle{left:calc(100% - 53px)!important;cursor:default}
-.track.done .fill{width:100%!important}
-.track.done .lbl{opacity:0}
-.note,.hint{color:#7d7387;font-size:8px;letter-spacing:2.5px;text-transform:uppercase;text-align:center}
-.note{margin-top:14px}
-.hint{margin-top:22px;font-size:8.5px;letter-spacing:3px;transition:opacity .4s}
-.letter{display:none;position:relative;width:min(540px,92vw);margin:34px auto 0;padding:46px 34px 42px;border-radius:26px;background:linear-gradient(160deg,#0b0412,#030105 70%,#000);border:1px solid var(--bd);box-shadow:inset 0 0 0 1px rgba(184,77,255,.08),0 28px 85px rgba(0,0,0,.95),0 0 45px rgba(138,43,226,.16);text-align:center;overflow:hidden}
-.letter::before,.letter::after{content:"";position:absolute;width:34px;height:34px;border:0 solid var(--pm);pointer-events:none}
-.letter::before{top:14px;left:14px;border-width:1px 0 0 1px}
-.letter::after{bottom:14px;right:14px;border-width:0 1px 1px 0}
-.letter.show{display:block;animation:rise 1s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes rise{0%{opacity:0;transform:translateY(30px) scale(.96)}100%{opacity:1;transform:none}}
-.ll{opacity:0;transform:translateY(14px)}
-.letter.show .ll{animation:fadeUp .85s cubic-bezier(.16,1,.3,1) forwards;animation-delay:var(--d,0s)}
-.eye{font-size:8.5px;letter-spacing:4.5px;color:var(--pb);margin-bottom:20px;text-transform:uppercase}
-.letter h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(34px,6vw,42px);margin-bottom:22px}
-.letter p{font-family:'Cormorant Garamond',serif;font-size:clamp(19px,3.8vw,21.5px);line-height:1.7;margin:0 auto 16px;max-width:445px;color:#e2dbe8}
-.sig{margin-top:28px;padding-top:20px;border-top:1px solid rgba(157,78,221,.25)}
-.sig-w{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#a397ad}
-.sig-n{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:18px;letter-spacing:3px;text-transform:uppercase;margin-top:8px;color:var(--pb);text-shadow:0 0 18px rgba(184,77,255,.5)}
-.sg{margin-top:30px;padding-top:24px;border-top:1px solid rgba(157,78,221,.25)}
-.sg h3{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:28px}
-.sg p{font-size:18px;margin-bottom:6px}
-.sg input,.sg textarea{display:block;width:100%;margin-top:12px;padding:13px 15px;border-radius:14px;border:1px solid var(--bd);background:#040108;color:#fff;font:inherit;font-size:14px;text-align:left;outline:none}
-.sg input:focus,.sg textarea:focus{border-color:var(--pb)}
-.sg textarea{min-height:110px;resize:vertical}
-.send{display:inline-block;margin-top:16px;padding:13px 24px;border-radius:50px;border:1px solid var(--pb);background:rgba(138,43,226,.2);color:#fff;text-decoration:none;font-size:9px;letter-spacing:2.5px;text-transform:uppercase}
-.send:hover{background:rgba(138,43,226,.35);box-shadow:0 0 22px rgba(138,43,226,.35)}
-.sg-n{margin-top:10px;min-height:16px;font-size:11px;color:var(--mut)}
-.foot{margin-top:38px;text-align:center;width:100%;max-width:560px}
-.foot-n{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:14px;letter-spacing:4px;text-transform:uppercase}
-.soc{display:flex;justify-content:center;gap:12px;margin-top:20px;flex-wrap:wrap}
-.soc a{display:inline-flex;align-items:center;gap:9px;padding:11px 19px;border-radius:50px;border:1px solid rgba(157,78,221,.4);background:rgba(138,43,226,.08);color:#fff;text-decoration:none;font-size:8.5px;letter-spacing:2.3px;transition:all .35s}
-.soc a svg{width:16px;height:16px;stroke:var(--pb)}
-.soc a:hover{border-color:var(--pb);background:rgba(138,43,226,.22);box-shadow:0 0 22px rgba(138,43,226,.35);transform:translateY(-2px)}
-.fn{margin-top:24px;font-size:7.5px;letter-spacing:3.5px;color:#585061}
-@media(max-width:480px){.page{padding:28px 16px}.card{padding:32px 18px 26px}.letter{padding:36px 22px 32px}.soc{gap:10px}.soc a{padding:10px 15px;font-size:8px}.cd-box{width:60px}}
-@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root{
+ --purple:#b84dff;--violet:#8a2be2;--pink:#e6b8ff;
+ --muted:#a99bb3;--border:rgba(184,77,255,.35);
+ --gold:#e8c879;--bg:#050008;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:var(--bg);color:#fff;
+ font-family:Montserrat,sans-serif;
+ overflow-x:hidden;min-height:100vh;
+}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+.aurora{position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background:radial-gradient(ellipse at 50% 20%,rgba(100,20,160,.2),transparent 55%),
+ radial-gradient(ellipse at 10% 80%,rgba(80,10,120,.12),transparent 45%)}
+.container{width:min(900px,92%);margin:auto}
+section{padding:65px 0;position:relative}
+.center{text-align:center}
+.kicker{font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--purple);margin-bottom:15px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:400}
+h1{font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(26px,6vw,42px);letter-spacing:2px}
+h2{font-size:clamp(32px,6vw,44px)}
+p{line-height:1.8;color:#d8cddd}
+.muted{color:var(--muted)}
+.glow{color:var(--purple);text-shadow:0 0 20px rgba(184,77,255,.6)}
+.btn{
+ display:inline-block;border:1px solid var(--border);
+ background:linear-gradient(135deg,rgba(138,43,226,.25),rgba(184,77,255,.08));
+ color:white;padding:13px 22px;border-radius:40px;
+ font-size:10px;letter-spacing:2px;text-transform:uppercase;
+ transition:.3s;text-decoration:none;
+}
+.btn:hover{background:rgba(138,43,226,.4);border-color:var(--purple);transform:translateY(-2px);box-shadow:0 0 25px #8a2be244}
+.btn.gold{border-color:#bda15b;color:#f5df9f}
+.panel{
+ background:linear-gradient(145deg,#12071c,#08040c 75%);
+ border:1px solid var(--border);border-radius:25px;
+ padding:28px;box-shadow:0 20px 70px #0009,0 0 30px #8a2be215;
+}
+.hidden{display:none!important}
+
+/* Intro */
+#intro{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 15px}
+.gift-wrap{margin:30px auto;width:180px;height:180px;display:grid;place-items:center;cursor:pointer;position:relative}
+.gift{font-size:105px;filter:drop-shadow(0 0 25px #b84dff);animation:giftFloat 2s ease-in-out infinite}
+.gift-wrap:after{content:"";position:absolute;inset:15px;border:1px solid #b84dff66;border-radius:50%;animation:ring 2.5s infinite}
+@keyframes giftFloat{50%{transform:translateY(-13px) rotate(3deg)}}
+@keyframes ring{to{transform:scale(1.3);opacity:0}}
+#introMessage{min-height:30px;font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--pink)}
+.intro-sub{font-size:10px;letter-spacing:3px;color:var(--muted);margin-top:15px}
+
+/* Countdown */
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px auto}
+.timebox{width:75px;padding:14px 5px;background:#100718;border:1px solid var(--border);border-radius:15px}
+.timebox strong{display:block;font-family:"Plus Jakarta Sans";font-size:25px}
+.timebox span{font-size:8px;letter-spacing:2px;color:var(--muted)}
+
+/* Main card */
+#mainExperience{padding-top:25px}
+.brand{letter-spacing:4px;font-size:11px;color:var(--purple);margin-bottom:14px}
+.card{max-width:430px;margin:25px auto;padding:38px 24px;text-align:center}
+.logo{width:65px;height:65px;border:1px solid var(--purple);border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;font-weight:800;font-size:21px;box-shadow:0 0 30px #8a2be255}
+.card .sub{font-family:"Cormorant Garamond";font-size:22px;font-style:italic;margin-top:12px}
+.track{max-width:320px;height:58px;margin:30px auto 0;background:#050008;border:1px solid var(--border);border-radius:40px;position:relative;touch-action:pan-y;overflow:hidden;user-select:none}
+.track-fill{position:absolute;inset:0 auto 0 0;width:52px;background:#8a2be266;border-radius:40px}
+.track-label{position:absolute;inset:0;display:grid;place-items:center;font-size:9px;letter-spacing:2px;color:#d8b5ed;pointer-events:none}
+.handle{position:absolute;left:4px;top:4px;width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#d18cff,#7616bb);display:grid;place-items:center;z-index:2;touch-action:none}
+.handle span{font-size:23px}
+.track.done .handle{left:calc(100% - 52px)!important}
+.track.done .track-label{opacity:0}
+.track.done .track-fill{width:100%}
+.note{font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:14px}
+
+/* Letter */
+#letter{margin:30px auto;max-width:580px;padding:40px 28px;text-align:center;animation:appear .8s ease}
+@keyframes appear{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+#letter p{font-family:"Cormorant Garamond";font-size:21px;margin:15px auto;max-width:480px}
+.signature{margin-top:30px;padding-top:20px;border-top:1px solid var(--border)}
+.signature strong{display:block;margin-top:10px;color:var(--purple);letter-spacing:3px}
+
+/* Feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:25px}
+.feature{padding:24px;text-align:center}
+.feature-icon{font-size:35px;margin-bottom:12px}
+.feature h3{font-size:25px;margin-bottom:10px}
+.feature p{font-size:12px}
+.feature button{margin-top:16px}
+
+/* Fortune */
+#fortuneResult{font-family:"Cormorant Garamond";font-size:25px;color:var(--pink);margin:20px auto;min-height:75px;max-width:500px}
+
+/* Memories */
+.timeline{max-width:650px;margin:25px auto;text-align:left}
+.memory{border-left:1px solid var(--purple);padding:0 0 25px 25px;position:relative}
+.memory:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--purple);left:-5px;top:5px;box-shadow:0 0 12px var(--purple)}
+.memory h3{font-size:24px}
+.memory p{font-size:13px;margin-top:5px}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px auto}
+.gallery img{width:100%;height:140px;object-fit:cover;border-radius:12px;border:1px solid var(--border);cursor:pointer}
+.gallery .empty{height:140px;border:1px dashed var(--border);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:11px}
+#photoInput{display:none}
+#lightbox{position:fixed;inset:0;background:#000e;z-index:50;display:grid;place-items:center;padding:20px}
+#lightbox img{max-width:95%;max-height:85vh;border-radius:15px}
+
+/* Surprise */
+#secretMessage{font-family:"Cormorant Garamond";font-size:25px;color:var(--pink);min-height:100px;line-height:1.6;margin:20px 0}
+
+/* Balloons */
+.balloon-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0}
+.pop-balloon{border:0;background:none;font-size:40px;transition:.2s}
+.pop-balloon:hover{transform:scale(1.2)}
+#balloonMessage{min-height:50px;color:var(--pink);font-family:"Cormorant Garamond";font-size:23px}
+
+/* Awards */
+#award{font-size:26px;color:var(--pink);font-family:"Cormorant Garamond";min-height:55px;margin:18px}
+
+/* Inputs */
+input,textarea{width:100%;padding:14px;border:1px solid var(--border);background:#08040c;color:white;border-radius:12px;margin:8px 0;outline:none}
+textarea{min-height:100px;resize:vertical}
+.form{max-width:500px;margin:20px auto;text-align:left}
+.form label{font-size:11px;color:var(--muted)}
+.form button{margin-top:10px}
+.form-note{font-size:11px;color:var(--muted);margin-top:12px}
+
+/* Compatibility */
+.range{width:100%;accent-color:var(--purple);margin:25px 0}
+#compatValue{font-size:42px;color:var(--purple);font-family:"Plus Jakarta Sans"}
+
+/* Music */
+.music-control{position:fixed;right:15px;top:15px;z-index:30;border:1px solid var(--border);background:#100718;color:white;border-radius:50px;padding:12px;font-size:12px}
+
+/* Footer */
+footer{padding:50px 15px;text-align:center;border-top:1px solid #8a2be222}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px}
+.social a{color:white;text-decoration:none;border:1px solid var(--border);border-radius:30px;padding:11px 16px;font-size:9px;letter-spacing:2px}
+.social a:hover{background:#8a2be244}
+.small{font-size:9px;letter-spacing:3px;color:#66596d}
+.modal{position:fixed;inset:0;background:#000e;z-index:60;display:grid;place-items:center;padding:20px}
+.modal .panel{max-width:440px;width:100%;text-align:center}
+.close{float:right;background:none;color:white;border:0;font-size:23px}
+@media(max-width:500px){
+ section{padding:48px 0}
+ .card{padding:30px 18px}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery img{height:125px}
+ .panel{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
-<div class="glow"></div>
-<canvas id="cv"></canvas>
-<main class="page">
+<div class="aurora"></div>
+<canvas id="particles"></canvas>
+<button class="music-control" id="musicBtn" aria-label="Toggle ambient music">♫ Music OFF</button>
 
-  <div class="orn rv d1"><i></i><b></b><i></i></div>
-
-  <section class="cd rv d1" aria-label="Countdown to New Year 2027">
-    <div class="cd-t" id="cdT">New Year 2027 begins in</div>
-    <div class="cd-row" id="cdRow">
-      <div class="cd-box"><div class="cd-n" id="cdD">0</div><div class="cd-l">Days</div></div>
-      <div class="cd-box"><div class="cd-n" id="cdH">00</div><div class="cd-l">Hours</div></div>
-      <div class="cd-box"><div class="cd-n" id="cdM">00</div><div class="cd-l">Mins</div></div>
-      <div class="cd-box"><div class="cd-n" id="cdS">00</div><div class="cd-l">Secs</div></div>
-    </div>
-    <div class="cd-done" id="cdDone" hidden>Happy New Year 2027!</div>
-  </section>
-
-  <div class="stage rv d2">
-    <div class="card" id="card">
-      <div class="ring"><span class="mono">VG</span></div>
-      <div class="name">VICKY GOPHANE</div>
-      <div class="sub">Sent you a personal note for 2027</div>
-      <div class="track" id="track" aria-label="Slide to accept and open the message">
-        <div class="fill" id="fill"></div>
-        <div class="lbl" id="lbl">Slide to open</div>
-        <div class="handle" id="handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Slide right to open VICKY GOPHANE's message">
-          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-        </div>
-      </div>
-      <div class="note" id="note">Swipe right to unlock</div>
-    </div>
+<!-- MYSTERY GIFT -->
+<section id="intro">
+ <div class="container">
+  <div class="kicker">A little surprise awaits you</div>
+  <h1>Something Special<br><span class="glow">For Someone Special</span></h1>
+  <div class="gift-wrap" id="giftButton" role="button" tabindex="0" aria-label="Open mystery gift">
+   <div class="gift" id="gift">🎁</div>
   </div>
+  <div id="introMessage">A gift filled with wishes, memories and smiles.</div>
+  <div class="intro-sub">PREPARED WITH LOVE · VICKY GOPHANE</div>
+  <button class="btn" id="openGift" style="margin-top:25px">Open your surprise ✨</button>
+ </div>
+</section>
 
-  <div class="hint rv d2" id="hint">A personal message is waiting · 2027</div>
+<!-- MAIN EXPERIENCE -->
+<main id="mainExperience" class="hidden">
+ <section class="center">
+  <div class="container">
+   <div class="kicker">The countdown has begun</div>
+   <h2>Welcome to <span class="glow">2027</span></h2>
+   <div class="countdown" id="countdown">
+    <div class="timebox"><strong id="days">00</strong><span>DAYS</span></div>
+    <div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div>
+    <div class="timebox"><strong id="minutes">00</strong><span>MINS</span></div>
+    <div class="timebox"><strong id="seconds">00</strong><span>SECS</span></div>
+   </div>
+   <div id="newYearText" class="glow hidden" style="font-size:25px;font-family:'Cormorant Garamond'">Happy New Year 2027! 🎆</div>
+  </div>
+ </section>
 
-  <section class="letter" id="letter" aria-live="polite">
-    <div class="eye ll" style="--d:.15s">From The Heart · New Year 2027</div>
-    <h2 class="ll" style="--d:.32s">Dear Friend,</h2>
-    <p class="ll" style="--d:.5s">I know I shared too many reels with you this year and maybe irritated you, im judging by your late replies...but trust me, I just wanted to be the reason behind your happiness.</p>
-    <p class="ll" style="--d:.68s">No matter what life brings, I won’t leave your side. Remember me in bad times and good times.</p>
-    <p class="ll" style="--d:.86s">I hope 2027 brings you endless joy, genuine laughter, great opportunities.</p>
-    <p class="ll" style="--d:1.04s">Get ready for even more reels and smiles in 2027 !</p>
-    <div class="sig ll" style="--d:1.22s">
-      <div class="sig-w">With warm wishes &amp; love,</div>
-      <div class="sig-n">VICKY GOPHANE ♡</div>
+ <section class="center" style="padding-top:10px">
+  <div class="container">
+   <div class="card panel">
+    <div class="logo">VG</div>
+    <div class="brand">A PERSONAL MESSAGE FROM</div>
+    <h1>VICKY GOPHANE</h1>
+    <div class="sub">A little note for your new beginning.</div>
+    <div class="form" style="margin-bottom:0">
+     <label for="visitorName">First, tell me your name (optional)</label>
+     <input id="visitorName" maxlength="40" placeholder="Your name...">
     </div>
-
-    <div class="sg ll" style="--d:1.4s">
-      <h3>Tell me something about me</h3>
-      <p>A thing you like about me, a memory, or a suggestion for 2027. It comes straight to me on WhatsApp.</p>
-      <input id="sgName" type="text" maxlength="40" placeholder="Your name (optional)" autocomplete="name">
-      <textarea id="sgMsg" maxlength="500" placeholder="Write a few words…"></textarea>
-      <a class="send" id="send" href="#" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
-      <div class="sg-n" id="sgNote"></div>
+    <div class="track" id="track">
+     <div class="track-fill" id="trackFill"></div>
+     <div class="track-label">SLIDE TO OPEN</div>
+     <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Slide to open the letter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span>›</span></div>
     </div>
-  </section>
+    <div class="note" id="slideNote">SWIPE RIGHT TO UNLOCK YOUR LETTER</div>
+   </div>
 
-  <footer class="foot rv d3">
-    <div class="foot-n">VICKY GOPHANE</div>
-    <div class="soc">
-      <a href="https://www.instagram.com/vicky.gophane/" target="_blank" rel="noopener noreferrer" aria-label="Connect on Instagram">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" fill="#b84dff" stroke="none"/></svg><span>INSTAGRAM</span>
-      </a>
-      <a href="https://wa.me/919637306424" target="_blank" rel="noopener noreferrer" aria-label="Connect on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/><path d="M9 8.5c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.2 1.6 2.1 2.1.3.2.5.2.7 0l.7-.8c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.4-.5.4-1.1.5-1.7.3-1-.3-2.2-.9-3.3-1.9-1.2-1.1-2-2.4-2.3-3.4-.3-1 .1-1.9.4-2.5Z" fill="#b84dff" stroke="none"/></svg><span>WHATSAPP</span>
-      </a>
-      <a href="https://www.linkedin.com/in/vikram-gophane" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><line x1="8" y1="11" x2="8" y2="16"/><line x1="8" y1="8" x2="8.01" y2="8"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg><span>LINKEDIN</span>
-      </a>
+   <article class="panel hidden" id="letter">
+    <div class="kicker">From the heart · New Year 2027</div>
+    <h2 id="dearName">Dear Friend,</h2>
+    <p>I know I shared too many reels with you this year and maybe irritated you, I'm judging by your late replies... but trust me, I just wanted to be the reason behind your happiness.</p>
+    <p>No matter what life brings, I won't leave your side. Remember me in bad times and good times.</p>
+    <p>I hope 2027 brings you endless joy, genuine laughter, and great opportunities.</p>
+    <p>Get ready for even more reels and smiles in 2027!</p>
+    <div class="signature">
+     <div class="muted" style="font-family:'Cormorant Garamond';font-size:21px">With warm wishes &amp; love,</div>
+     <strong>VICKY GOPHANE ♡</strong>
     </div>
-    <div class="fn">CRAFTED WITH CARE · NEW YEAR 2027</div>
-  </footer>
+   </article>
+  </div>
+ </section>
+
+ <!-- MUSIC + SECRET MESSAGE -->
+ <section class="center">
+  <div class="container">
+   <div class="kicker">A little more magic</div>
+   <h2>There's More <span class="glow">For You</span></h2>
+   <div class="feature-grid">
+    <div class="panel feature">
+     <div class="feature-icon">💌</div>
+     <h3>One More Thing</h3>
+     <p>A message I wanted to tell you personally.</p>
+     <button class="btn" id="secretBtn">Reveal secret</button>
+     <div id="secretMessage"></div>
+    </div>
+    <div class="panel feature">
+     <div class="feature-icon">🔮</div>
+     <h3>Your 2027 Fortune</h3>
+     <p>Discover a little positive prediction for your year.</p>
+     <button class="btn" id="fortuneBtn">Reveal my fortune</button>
+     <div id="fortuneResult">Your future is full of possibilities...</div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- BALLOONS -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">Pop a balloon, find a wish</div>
+   <h2>Choose Your <span class="glow">Surprise</span></h2>
+   <p>Tap a balloon to reveal a little wish for you.</p>
+   <div class="balloon-row" id="balloons">
+    <button class="pop-balloon" aria-label="Pop balloon 1">🎈</button>
+    <button class="pop-balloon" aria-label="Pop balloon 2">🎈</button>
+    <button class="pop-balloon" aria-label="Pop balloon 3">🎈</button>
+    <button class="pop-balloon" aria-label="Pop balloon 4">🎈</button>
+    <button class="pop-balloon" aria-label="Pop balloon 5">🎈</button>
+   </div>
+   <div id="balloonMessage">Your little surprise is waiting...</div>
+  </div>
+ </section>
+
+ <!-- MEMORIES TIMELINE -->
+ <section>
+  <div class="container">
+   <div class="center">
+    <div class="kicker">The moments that matter</div>
+    <h2>Our Little <span class="glow">Moments</span></h2>
+    <p class="muted">Every friendship has a story worth remembering.</p>
+   </div>
+   <div class="timeline">
+    <div class="memory"><h3>🌸 The First Hello</h3><p>Every beautiful connection begins with a little conversation.</p></div>
+    <div class="memory"><h3>😂 The Funny Moments</h3><p>The random talks, silly jokes and moments that made us laugh.</p></div>
+    <div class="memory"><h3>💜 Through Everything</h3><p>Good days, bad days, and being there for each other.</p></div>
+    <div class="memory"><h3>✨ More Memories Ahead</h3><p>Our next chapter begins in 2027. Let's make it count!</p></div>
+   </div>
+   <div class="center muted" style="font-size:11px">You can customise these memories with your own real stories.</div>
+  </div>
+ </section>
+
+ <!-- PHOTO GALLERY -->
+ <section>
+  <div class="container center panel">
+   <div class="kicker">Memories worth keeping</div>
+   <h2>Our Photo <span class="glow">Wall</span></h2>
+   <p>Add your favourite photos to make this experience personal.</p>
+   <label class="btn" for="photoInput" style="margin-top:20px;display:inline-block">＋ Add photographs</label>
+   <input id="photoInput" type="file" accept="image/*" multiple>
+   <div class="gallery" id="gallery">
+    <div class="empty">Your memories go here ♡</div>
+    <div class="empty">Add a photo ✨</div>
+    <div class="empty">Make it memorable</div>
+   </div>
+   <p class="muted" style="font-size:10px">Photos are displayed locally in this browser and are not uploaded to a server.</p>
+  </div>
+ </section>
+
+ <!-- AWARDS -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">A very serious award ceremony</div>
+   <h2>2026 Personality <span class="glow">Awards</span></h2>
+   <p>Let's see which award you deserve!</p>
+   <div id="award">🏆 Your award is waiting...</div>
+   <button class="btn gold" id="awardBtn">Reveal my award</button>
+  </div>
+ </section>
+
+ <!-- COMPATIBILITY -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">Friendship statistics</div>
+   <h2>Our Friendship <span class="glow">Meter</span></h2>
+   <p>How good are we as friends? Be honest! 😂</p>
+   <input class="range" id="compat" type="range" min="0" max="100" value="75">
+   <div id="compatValue">75%</div>
+   <div id="compatText" class="glow">Partners in unlimited nonsense! 💜</div>
+  </div>
+ </section>
+
+ <!-- TIME CAPSULE -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">A message to your future self</div>
+   <h2>Your 2027 <span class="glow">Time Capsule</span></h2>
+   <p>Write one dream, goal or promise you want to achieve this year.</p>
+   <div class="form">
+    <input id="wishName" maxlength="40" placeholder="Your name (optional)">
+    <textarea id="wishText" maxlength="500" placeholder="In 2027, I want to..."></textarea>
+    <button class="btn" id="sealWish">Seal my wish ✨</button>
+    <div class="form-note" id="wishNote"></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- WHATSAPP CONFESSION -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">Your words matter</div>
+   <h2>Tell Me <span class="glow">Something</span></h2>
+   <p>A thing you like about me, a memory, or a suggestion for 2027.</p>
+   <div class="form">
+    <input id="messageName" maxlength="40" placeholder="Your name (optional)">
+    <select id="messageType">
+     <option value="Something I appreciate about you ❤️">Something I appreciate about you ❤️</option>
+     <option value="My funniest memory with you 😂">My funniest memory with you 😂</option>
+     <option value="A suggestion for your 2027 💡">A suggestion for your 2027 💡</option>
+     <option value="Something I wanted to tell you 💌">Something I wanted to tell you 💌</option>
+    </select>
+    <textarea id="messageText" maxlength="500" placeholder="Write a few words..."></textarea>
+    <button class="btn" id="sendMessage">Send on WhatsApp</button>
+    <div class="form-note" id="messageNote"></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- CELEBRATION -->
+ <section class="center">
+  <div class="container panel">
+   <div class="kicker">Let's celebrate</div>
+   <h2>Make It Rain <span class="glow">Happiness!</span></h2>
+   <p>One click. Unlimited celebration.</p>
+   <button class="btn gold" id="celebrateBtn" style="margin-top:22px">🎉 Celebrate 2027</button>
+  </div>
+ </section>
+
+ <!-- FINAL ENDING -->
+ <section class="center" id="ending">
+  <div class="container">
+   <div class="kicker">Before you go...</div>
+   <h2>One Last Hug <span class="glow">Before 2027</span></h2>
+   <button class="btn" id="hugBtn" style="margin-top:20px">Send a virtual hug ♡</button>
+   <div id="hugMessage" style="font-family:'Cormorant Garamond';font-size:27px;color:var(--pink);margin:25px auto;min-height:120px"></div>
+   <h1 class="glow">VICKY GOPHANE ♡</h1>
+   <p style="margin-top:12px">More memories. More laughter. Definitely more reels.</p>
+   <p>Thank you for being part of my journey.</p>
+   <div class="small" style="margin-top:20px">SEE YOU IN 2027 · WITH LOVE</div>
+  </div>
+ </section>
 </main>
 
+<footer>
+ <div class="brand">VICKY GOPHANE</div>
+ <div class="social">
+  <a href="https://www.instagram.com/vicky.gophane/" target="_blank" rel="noopener">INSTAGRAM</a>
+  <a href="https://wa.me/919637306424" target="_blank" rel="noopener">WHATSAPP</a>
+  <a href="https://www.linkedin.com/in/vikram-gophane" target="_blank" rel="noopener">LINKEDIN</a>
+ </div>
+ <div class="small">CRAFTED WITH CARE · NEW YEAR 2027</div>
+</footer>
+
+<div id="lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Photo preview">
+ <button class="close" id="closeLightbox" aria-label="Close photo preview">×</button>
+ <img id="lightboxImg" alt="Selected memory">
+</div>
+
+<div class="modal hidden" id="wishModal">
+ <div class="panel">
+  <button class="close" id="closeWish">×</button>
+  <div style="font-size:45px">💜</div>
+  <h2>Your wish is sealed!</h2>
+  <p style="margin-top:15px">May the universe help turn your dreams into beautiful realities in 2027.</p>
+  <button class="btn" id="sendWish">Send my wish to Vicky</button>
+ </div>
+</div>
+
 <script>
-/* Balloons and flowers */
-const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
-let W=cv.width=innerWidth,H=cv.height=innerHeight,balloons=[],flowers=[],running=false;
-addEventListener('resize',()=>{W=cv.width=innerWidth;H=cv.height=innerHeight});
-const PAL=[['#8a2be2','#d18cff','#380c63'],['#b84dff','#e6b8ff','#521485'],['#16121c','#4b4059','#050308'],['#6918b4','#b86bff','#260645']];
-class Balloon{
-  constructor(){this.x=Math.random()*W;this.y=H+60+Math.random()*260;this.rx=18+Math.random()*14;this.ry=this.rx*1.24;this.vy=-(3.6+Math.random()*3.2);this.sp=.03+Math.random()*.03;this.sw=18+Math.random()*22;this.ph=Math.random()*6.28;this.sl=45+Math.random()*25;this.c=PAL[Math.floor(Math.random()*4)]}
-  update(){this.y+=this.vy;this.ph+=this.sp;this.cx=this.x+Math.sin(this.ph)*this.sw}
-  draw(){
-    const x=this.cx,y=this.y,c=this.c;
-    ctx.save();
-    ctx.beginPath();ctx.moveTo(x,y+this.ry+3);
-    ctx.quadraticCurveTo(x+Math.sin(this.ph*1.5)*10,y+this.ry+this.sl*.5,x-Math.sin(this.ph*1.5)*8,y+this.ry+this.sl);
-    ctx.strokeStyle='rgba(255,255,255,.32)';ctx.lineWidth=1;ctx.stroke();
-    const g=ctx.createRadialGradient(x-this.rx*.35,y-this.ry*.35,this.rx*.1,x,y,this.ry*1.1);
-    g.addColorStop(0,c[1]);g.addColorStop(.45,c[0]);g.addColorStop(1,c[2]);
-    ctx.beginPath();ctx.ellipse(x,y,this.rx,this.ry,0,0,6.283);
-    ctx.fillStyle=g;ctx.shadowColor='rgba(138,43,226,.3)';ctx.shadowBlur=12;ctx.fill();
-    ctx.beginPath();ctx.ellipse(x-this.rx*.36,y-this.ry*.34,this.rx*.16,this.ry*.28,-.4,0,6.283);
-    ctx.fillStyle='rgba(255,255,255,.28)';ctx.fill();
-    ctx.restore();
-  }
-}
-class Flower{
-  constructor(){this.x=Math.random()*W;this.y=-30-Math.random()*280;this.s=7+Math.random()*7;this.vy=3.2+Math.random()*3.4;this.vx=(Math.random()-.5)*1.4;this.r=Math.random()*6.28;this.rs=(Math.random()-.5)*.1;this.ph=Math.random()*6.28;this.sp=.035+Math.random()*.03;this.full=Math.random()>.45;this.c=['#b84dff','#8a2be2','#d18cff','#ffffff','#6918b4'][Math.floor(Math.random()*5)]}
-  update(){this.y+=this.vy;this.ph+=this.sp;this.x+=this.vx+Math.sin(this.ph)*.9;this.r+=this.rs}
-  draw(){
-    ctx.save();ctx.translate(this.x,this.y);ctx.rotate(this.r);
-    ctx.fillStyle=this.c;ctx.shadowColor='rgba(184,77,255,.35)';ctx.shadowBlur=6;
-    if(this.full){
-      for(let i=0;i<5;i++){ctx.rotate(6.283/5);ctx.beginPath();ctx.ellipse(0,-this.s*.65,this.s*.42,this.s*.72,0,0,6.283);ctx.fill()}
-      ctx.beginPath();ctx.arc(0,0,this.s*.28,0,6.283);ctx.fillStyle=this.c==='#ffffff'?'#8a2be2':'#f3e5ff';ctx.fill();
-    }else{
-      const s=this.s;ctx.beginPath();ctx.moveTo(0,-s);
-      ctx.bezierCurveTo(s,-s*.4,s*.8,s,0,s);ctx.bezierCurveTo(-s*.8,s,-s,-s*.4,0,-s);ctx.fill();
-    }
-    ctx.restore();
-  }
-}
-function celebrate(){
-  const nb=W<500?18:28,nf=W<500?45:70;
-  for(let i=0;i<nb;i++)balloons.push(new Balloon());
-  for(let i=0;i<nf;i++)flowers.push(new Flower());
-  if(!running){running=true;loop()}
-}
-function loop(){
-  ctx.clearRect(0,0,W,H);
-  for(let i=balloons.length-1;i>=0;i--){const b=balloons[i];b.update();b.draw();if(b.y<-150)balloons.splice(i,1)}
-  for(let i=flowers.length-1;i>=0;i--){const f=flowers[i];f.update();f.draw();if(f.y>H+40)flowers.splice(i,1)}
-  if(balloons.length||flowers.length)requestAnimationFrame(loop);else running=false;
-}
+/* ---------------------------------
+   HELPERS
+---------------------------------- */
+const $=id=>document.getElementById(id);
+const WA="919637306424";
+const openWA=message=>{
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
+};
+const random=a=>a[Math.floor(Math.random()*a.length)];
 
-/* Countdown to midnight of New Year 2027 (viewer's local time) */
+/* ---------------------------------
+   MYSTERY GIFT
+---------------------------------- */
+function openGift(){
+ $("gift").textContent="💜";
+ $("introMessage").textContent="A little happiness, specially wrapped for you...";
+ $("openGift").textContent="Your surprise is ready!";
+ $("giftButton").style.pointerEvents="none";
+ setTimeout(()=>{
+  $("intro").classList.add("hidden");
+  $("mainExperience").classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"smooth"});
+  celebrate(45);
+ },1100);
+}
+$("openGift").addEventListener("click",openGift);
+$("giftButton").addEventListener("click",openGift);
+$("giftButton").addEventListener("keydown",e=>{
+ if(e.key==="Enter"||e.key===" ")openGift();
+});
+
+/* ---------------------------------
+   COUNTDOWN
+---------------------------------- */
 const target=new Date(2027,0,1,0,0,0).getTime();
-const pad=n=>String(n).padStart(2,'0');
-const put=(id,v)=>{document.getElementById(id).textContent=v};
-let counting=false;
-function tick(){
-  const ms=target-Date.now();
-  if(ms<=0){
-    document.getElementById('cdRow').hidden=true;
-    document.getElementById('cdDone').hidden=false;
-    document.getElementById('cdT').textContent='It’s here';
-    if(counting)celebrate();
-    clearInterval(timer);
-    return;
-  }
-  counting=true;
-  const s=Math.floor(ms/1000);
-  put('cdD',Math.floor(s/86400));put('cdH',pad(Math.floor(s%86400/3600)));
-  put('cdM',pad(Math.floor(s%3600/60)));put('cdS',pad(s%60));
+let newYearCelebrated=false;
+function countdown(){
+ const diff=target-Date.now();
+ if(diff<=0){
+  $("countdown").classList.add("hidden");
+  $("newYearText").classList.remove("hidden");
+  if(!newYearCelebrated){newYearCelebrated=true;celebrate(100)}
+  return;
+ }
+ const total=Math.floor(diff/1000);
+ $("days").textContent=Math.floor(total/86400);
+ $("hours").textContent=String(Math.floor(total%86400/3600)).padStart(2,"0");
+ $("minutes").textContent=String(Math.floor(total%3600/60)).padStart(2,"0");
+ $("seconds").textContent=String(total%60).padStart(2,"0");
 }
-const timer=setInterval(tick,1000);tick();
+countdown();
+const countdownTimer=setInterval(()=>{
+ if(Date.now()>=target){clearInterval(countdownTimer)}
+ countdown();
+},1000);
 
-/* Card tilt on desktop */
-const card=document.getElementById('card');
-card.addEventListener('mousemove',e=>{
-  if(innerWidth<768)return;
-  const r=card.getBoundingClientRect();
-  card.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*7}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*7}deg)`;
+/* ---------------------------------
+   PERSONAL GREETING + SLIDE
+---------------------------------- */
+let opened=false;
+function openLetter(){
+ if(opened)return;
+ opened=true;
+ const name=$("visitorName").value.trim();
+ $("dearName").textContent="Dear "+(name||"Friend")+",";
+ $("letter").classList.remove("hidden");
+ $("track").classList.add("done");
+ $("slideNote").textContent="YOUR MESSAGE IS UNLOCKED ♡";
+ celebrate(35);
+ setTimeout(()=>$("letter").scrollIntoView({behavior:"smooth",block:"center"}),250);
+}
+const track=$("track"),handle=$("handle");
+let dragging=false,startX=0,startLeft=4;
+function moveHandle(clientX){
+ const rect=track.getBoundingClientRect();
+ const max=rect.width-handle.offsetWidth-8;
+ const next=Math.max(4,Math.min(max,startLeft+clientX-startX));
+ handle.style.left=next+"px";
+ $("trackFill").style.width=(next+handle.offsetWidth)+"px";
+ handle.setAttribute("aria-valuenow",Math.round((next-4)/Math.max(1,max)*100));
+ if(next>=max-3)openLetter();
+}
+handle.addEventListener("pointerdown",e=>{
+ if(opened)return;
+ dragging=true;startX=e.clientX;
+ startLeft=parseFloat(getComputedStyle(handle).left)||4;
+ handle.setPointerCapture(e.pointerId);
 });
-card.addEventListener('mouseleave',()=>{card.style.transform='none'});
+handle.addEventListener("pointermove",e=>{if(dragging)moveHandle(e.clientX)});
+handle.addEventListener("pointerup",()=>{
+ if(!dragging)return;
+ dragging=false;
+ if(!opened){
+  handle.style.transition="left .3s";
+  $("trackFill").style.transition="width .3s";
+  handle.style.left="4px";$("trackFill").style.width="52px";
+  handle.setAttribute("aria-valuenow","0");
+ }
+});
+handle.addEventListener("keydown",e=>{
+ if(e.key==="ArrowRight"){e.preventDefault();openLetter()}
+});
+track.addEventListener("click",()=>{if(!opened)openLetter()});
 
-/* Slide to open */
-const track=document.getElementById('track'),handle=document.getElementById('handle'),fill=document.getElementById('fill'),lbl=document.getElementById('lbl'),note=document.getElementById('note'),letter=document.getElementById('letter'),hint=document.getElementById('hint');
-let dragging=false,accepted=false,startX=0,startLeft=5;
-const travel=()=>track.clientWidth-handle.offsetWidth-10;
-function setHandle(x){
-  const t=travel(),n=Math.max(5,Math.min(t+5,startLeft+x-startX));
-  handle.style.transition=fill.style.transition='none';
-  handle.style.left=n+'px';fill.style.width=(n+handle.offsetWidth-2)+'px';
-  const p=Math.round((n-5)/t*100);
-  lbl.style.opacity=Math.max(0,1-p/65);handle.setAttribute('aria-valuenow',String(p));
-  if(p>=88)openMessage();
-}
-function endSlide(){
-  if(!dragging||accepted)return;
-  dragging=false;
-  handle.style.transition='left .35s cubic-bezier(.22,1,.36,1)';fill.style.transition='width .35s cubic-bezier(.22,1,.36,1)';
-  handle.style.left='5px';fill.style.width='56px';lbl.style.opacity='1';handle.setAttribute('aria-valuenow','0');
-}
-function openMessage(){
-  if(accepted)return;
-  accepted=true;dragging=false;
-  handle.style.transition='left .25s ease';fill.style.transition='width .25s ease';
-  track.classList.add('done');handle.setAttribute('aria-valuenow','100');handle.setAttribute('aria-label','Message unlocked');
-  note.textContent='Unlocked · Happy New Year 2027';hint.style.opacity='0';
-  if(navigator.vibrate)navigator.vibrate([30,40,60]);
-  celebrate();
-  setTimeout(()=>{letter.classList.add('show');letter.scrollIntoView({behavior:'smooth',block:'center'})},450);
-}
-handle.addEventListener('pointerdown',e=>{
-  if(accepted)return;
-  dragging=true;startX=e.clientX;startLeft=parseFloat(getComputedStyle(handle).left)||5;
-  handle.setPointerCapture?.(e.pointerId);e.preventDefault();
-});
-handle.addEventListener('pointermove',e=>{if(dragging&&!accepted)setHandle(e.clientX)});
-handle.addEventListener('pointerup',endSlide);
-handle.addEventListener('pointercancel',endSlide);
-handle.addEventListener('keydown',e=>{
-  if(accepted)return;
-  if(['ArrowRight','End','Enter',' '].includes(e.key)){e.preventDefault();openMessage()}
+/* ---------------------------------
+   SECRET MESSAGE TYPEWRITER
+---------------------------------- */
+const secret="No matter how busy life gets, never forget that you matter. Thank you for the laughs, the conversations and all the little moments. I genuinely wish you happiness, success and peace in 2027. Stay amazing! 💜";
+let secretShown=false;
+$("secretBtn").addEventListener("click",()=>{
+ if(secretShown){$("secretMessage").textContent=secret;return}
+ secretShown=true;
+ $("secretMessage").textContent="";
+ let i=0;
+ const timer=setInterval(()=>{
+  $("secretMessage").textContent+=secret[i++];
+  if(i>=secret.length)clearInterval(timer);
+ },38);
 });
 
-/* Suggestion box: opens WhatsApp with the message ready to send */
-const sgName=document.getElementById('sgName'),sgMsg=document.getElementById('sgMsg'),send=document.getElementById('send'),sgNote=document.getElementById('sgNote');
-function buildLink(){
-  const name=sgName.value.trim(),msg=sgMsg.value.trim();
-  const text='Hi Vicky! '+(name?'This is '+name+'. ':'')+'Something about you: '+msg;
-  send.href='https://wa.me/919637306424?text='+encodeURIComponent(text);
-}
-sgName.addEventListener('input',buildLink);
-sgMsg.addEventListener('input',buildLink);
-send.addEventListener('click',e=>{
-  if(!sgMsg.value.trim()){e.preventDefault();sgNote.textContent='Please write a few words first.';return}
-  buildLink();
-  sgNote.textContent='Opening WhatsApp… just press send there. Thank you!';
+/* ---------------------------------
+   RANDOM FORTUNE
+---------------------------------- */
+const fortunes=[
+ "A beautiful opportunity will find its way to you. 🚀",
+ "Your hard work is preparing you for something wonderful. 🌟",
+ "Unexpected happiness is closer than you think. ❤️",
+ "2027 is your year to grow, explore and shine. ✨",
+ "A new journey may lead to your biggest achievement. 🌍",
+ "More peace, less overthinking. You deserve both. 🌸",
+ "A beautiful friendship or connection will surprise you. 💜",
+ "Your confidence will take you further than you imagine. 🔥",
+ "Good things are coming. Keep believing in yourself. 🌈",
+ "Your next chapter is going to be worth remembering. 📖"
+];
+$("fortuneBtn").addEventListener("click",()=>{
+ $("fortuneResult").textContent=random(fortunes);
+ celebrate(12);
 });
+
+/* ---------------------------------
+   BALLOON POPS
+---------------------------------- */
+const balloonWishes=[
+ "May your year be filled with happiness! ❤️",
+ "May every dream find its way to reality! ✨",
+ "May you meet wonderful opportunities! 🚀",
+ "May you laugh a little louder this year! 😂",
+ "May your heart always find peace! 💜",
+ "May 2027 bring unforgettable memories! 🌸"
+];
+document.querySelectorAll(".pop-balloon").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  if(btn.dataset.popped)return;
+  btn.dataset.popped="true";
+  btn.textContent="💥";
+  setTimeout(()=>btn.textContent="✨",250);
+  $("balloonMessage").textContent=random(balloonWishes);
+  celebrate(15);
+ });
+});
+
+/* ---------------------------------
+   PHOTO GALLERY
+---------------------------------- */
+const photoInput=$("photoInput"),gallery=$("gallery");
+photoInput.addEventListener("change",()=>{
+ const files=Array.from(photoInput.files||[]).filter(f=>f.type.startsWith("image/")).slice(0,12);
+ if(!files.length)return;
+ gallery.innerHTML="";
+ files.forEach(file=>{
+  const url=URL.createObjectURL(file);
+  const img=document.createElement("img");
+  img.src=url;img.alt="Personal memory";
+  img.addEventListener("click",()=>{
+   $("lightboxImg").src=url;
+   $("lightbox").classList.remove("hidden");
+  });
+  gallery.appendChild(img);
+ });
+});
+$("closeLightbox").addEventListener("click",()=>$("lightbox").classList.add("hidden"));
+$("lightbox").addEventListener("click",e=>{
+ if(e.target===$("lightbox"))$("lightbox").classList.add("hidden");
+});
+
+/* ---------------------------------
+   PERSONALITY AWARDS
+---------------------------------- */
+const awards=[
+ "🏆 Professional Overthinker of 2026",
+ "📱 Reel Watching Champion",
+ "😂 CEO of Random Conversations",
+ "💜 Best Human to Talk To",
+ "⏰ World's Most Talented Late Replier",
+ "🌟 Certified Good Vibes Creator",
+ "🎭 Master of Unexpected Surprises",
+ "❤️ Friendship Legend of the Year"
+];
+$("awardBtn").addEventListener("click",()=>{
+ $("award").textContent=random(awards);
+ celebrate(10);
+});
+
+/* ---------------------------------
+   FRIENDSHIP METER
+---------------------------------- */
+function updateCompatibility(){
+ const v=+$("compat").value;
+ $("compatValue").textContent=v+"%";
+ $("compatText").textContent=
+  v<=30?"We need more conversations! 😂":
+  v<=50?"A friendship in progress! 🌱":
+  v<=70?"Getting stronger every day! 💜":
+  v<=99?"Partners in unlimited nonsense! 🤝":
+  "LEGENDARY FRIENDSHIP UNLOCKED! 🏆";
+}
+$("compat").addEventListener("input",updateCompatibility);
+updateCompatibility();
+
+/* ---------------------------------
+   TIME CAPSULE
+---------------------------------- */
+let sealedWish="";
+$("sealWish").addEventListener("click",()=>{
+ const wish=$("wishText").value.trim();
+ if(!wish){$("wishNote").textContent="Write a wish before sealing it. 💜";return}
+ const name=$("wishName").value.trim()||"A friend";
+ sealedWish="My 2027 wish from "+name+": "+wish;
+ $("wishNote").textContent="Your wish is ready to be sealed. ✨";
+ $("wishModal").classList.remove("hidden");
+ celebrate(25);
+});
+$("closeWish").addEventListener("click",()=>$("wishModal").classList.add("hidden"));
+$("sendWish").addEventListener("click",()=>{
+ if(sealedWish)openWA("Hello Vicky! 💜\n"+sealedWish);
+});
+$("wishModal").addEventListener("click",e=>{
+ if(e.target===$("wishModal"))$("wishModal").classList.add("hidden");
+});
+
+/* ---------------------------------
+   WHATSAPP MESSAGE BOX
+---------------------------------- */
+$("sendMessage").addEventListener("click",()=>{
+ const name=$("messageName").value.trim()||"A friend";
+ const type=$("messageType").value;
+ const msg=$("messageText").value.trim();
+ if(!msg){$("messageNote").textContent="Please write a message first. 💜";return}
+ openWA("Hello Vicky! 💜\nName: "+name+"\n"+type+"\n\n"+msg);
+ $("messageNote").textContent="WhatsApp is opening. Please press Send there.";
+});
+
+/* ---------------------------------
+   CELEBRATION PARTICLES
+---------------------------------- */
+const canvas=$("particles"),ctx=canvas.getContext("2d");
+let W,H,particles=[],raf=null;
+function resize(){
+ const dpr=Math.min(devicePixelRatio||1,2);
+ W=innerWidth;H=innerHeight;
+ canvas.width=W*dpr;canvas.height=H*dpr;
+ canvas.style.width=W+"px";canvas.style.height=H+"px";
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+resize();addEventListener("resize",resize);
+const colours=["#b84dff","#d18cff","#ffffff","#e8c879","#8a2be2"];
+function celebrate(amount=30){
+ for(let i=0;i<amount;i++){
+  particles.push({
+   x:Math.random()*W,y:Math.random()*H,
+   vx:(Math.random()-.5)*5,vy:Math.random()*-5-1,
+   life:100+Math.random()*100,
+   size:2+Math.random()*5,
+   colour:random(colours),
+   rotation:Math.random()*6.28,
+   spin:(Math.random()-.5)*.2,
+   type:Math.random()>.5?"flower":"confetti"
+  });
+ }
+ if(!raf)animate();
+}
+function animate(){
+ ctx.clearRect(0,0,W,H);
+ for(let i=particles.length-1;i>=0;i--){
+  const p=particles[i];
+  p.x+=p.vx;p.y+=p.vy;p.vy+=.045;
+  p.rotation+=p.spin;p.life--;
+  ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rotation);
+  ctx.fillStyle=p.colour;ctx.globalAlpha=Math.min(1,p.life/30);
+  if(p.type==="flower"){
+   for(let j=0;j<5;j++){
+    ctx.rotate(Math.PI*2/5);
+    ctx.beginPath();ctx.ellipse(0,-p.size,p.size*.45,p.size,0,0,Math.PI*2);ctx.fill();
+   }
+  }else ctx.fillRect(-p.size/2,-p.size/2,p.size,p.size*1.5);
+  ctx.restore();
+  if(p.life<=0||p.y>H+30)particles.splice(i,1);
+ }
+ if(particles.length)raf=requestAnimationFrame(animate);
+ else{cancelAnimationFrame(raf);raf=null;ctx.clearRect(0,0,W,H)}
+}
+$("celebrateBtn").addEventListener("click",()=>{
+ celebrate(180);
+ $("celebrateBtn").textContent="HAPPINESS UNLEASHED! 💜";
+ setTimeout(()=>$("celebrateBtn").textContent="🎉 Celebrate 2027",2500);
+});
+
+/* ---------------------------------
+   FINAL HUG
+---------------------------------- */
+let hugged=false;
+$("hugBtn").addEventListener("click",()=>{
+ if(hugged)return;
+ hugged=true;
+ $("hugMessage").textContent="🤗 Sending you the biggest virtual hug! 💜\n\nThank you for being part of my story. Here's to all the beautiful moments waiting for us!";
+ celebrate(100);
+ $("hugBtn").textContent="HUG SENT ♡";
+});
+
+/* ---------------------------------
+   ORIGINAL AMBIENT MUSIC
+   Generated with Web Audio API
+---------------------------------- */
+let audioCtx=null,master=null,musicPlaying=false,musicTimer=null,step=0;
+const notes=[261.63,329.63,392.00,523.25,392.00,329.63,293.66,349.23];
+function playTone(freq,duration,gain){
+ if(!audioCtx||!master)return;
+ const osc=audioCtx.createOscillator();
+ const volume=audioCtx.createGain();
+ osc.type="sine";osc.frequency.value=freq;
+ const now=audioCtx.currentTime;
+ volume.gain.setValueAtTime(.0001,now);
+ volume.gain.exponentialRampToValueAtTime(gain,now+.15);
+ volume.gain.exponentialRampToValueAtTime(.0001,now+duration);
+ osc.connect(volume);volume.connect(master);
+ osc.start(now);osc.stop(now+duration+.05);
+}
+function musicStep(){
+ if(!musicPlaying)return;
+ const f=notes[step%notes.length];
+ playTone(f,2.2,.035);
+ if(step%4===0)playTone(f/2,3,.018);
+ step++;
+}
+async function toggleMusic(){
+ if(!audioCtx){
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC){$("musicBtn").textContent="Music unavailable";return}
+  audioCtx=new AC();master=audioCtx.createGain();
+  master.gain.value=.7;master.connect(audioCtx.destination);
+ }
+ if(audioCtx.state==="suspended")await audioCtx.resume();
+ musicPlaying=!musicPlaying;
+ if(musicPlaying){
+  musicStep();musicTimer=setInterval(musicStep,1100);
+  $("musicBtn").textContent="♫ Music ON";
+ }else{
+  clearInterval(musicTimer);
+  $("musicBtn").textContent="♫ Music OFF";
+ }
+}
+$("musicBtn").addEventListener("click",toggleMusic);
+
+/* Respect reduced-motion preferences */
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ // Interactive features remain available; decorative effects are reduced.
+}
 </script>
 </body>
 </html>
