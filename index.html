@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -138,9 +137,34 @@
       max-width: 340px;
     }
 
+    .from-line {
+      margin-top: 0.8rem;
+      font-size: clamp(0.64rem, 2.7vw, 0.78rem);
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(246, 225, 170, 0.8);
+    }
+
+    .from-line strong {
+      display: block;
+      margin-top: 0.2rem;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1rem, 4.4vw, 1.35rem);
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      background: linear-gradient(110deg, #b8860b, #fff6d6, #d4af37, #fff6d6);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.35));
+      animation: shimmer 4.5s linear infinite;
+    }
+
     /* Name Input */
     .input-group {
-      margin-top: 1.35rem;
+      margin-top: 1.25rem;
       width: min(320px, 90vw);
     }
 
@@ -517,6 +541,11 @@
     <div class="divider"></div>
     <p class="subtitle">May this year sparkle with prosperity, joy, and golden moments.</p>
 
+    <div class="from-line">
+      Happy New Year Wishes From
+      <strong>Vicky Gophane</strong>
+    </div>
+
     <div class="input-group" id="inputGroup">
       <input
         type="text"
@@ -628,7 +657,6 @@
 
     const goldPalette = ['#fff8e1', '#f9e29c', '#e6be53', '#d4af37', '#ffefc2', '#ffffff'];
     const dust = [];
-    const sparkles = [];
     const fireworks = [];
 
     function drawStar(x, y, size, alpha, color, rotation = 0) {
@@ -746,7 +774,7 @@
 
     animate();
 
-    /* ========= MOBILE-FIRST SLIDER (TOUCH + POINTER + MOUSE) ========= */
+    /* ========= MOBILE-FIRST SLIDER (TOUCH + MOUSE) ========= */
     const introScreen = document.getElementById('introScreen');
     const messageScreen = document.getElementById('messageScreen');
     const friendNameInput = document.getElementById('friendName');
